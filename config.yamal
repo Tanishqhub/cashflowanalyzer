@@ -1,0 +1,12 @@
+# config.yaml
+app:
+  title: "Cash Flow Forecasting System"
+  description: "Machine learning-based cash flow forecasting and risk analysis"
+
+forecasting:
+  default_horizon: 3
+  models: ["XGBoost", "Random Forest", "Gradient Boosting"]
+
+risk:
+  default_overdraft_threshold: -500000
+  default_liquidity_target: 1000000
